@@ -31,8 +31,8 @@ token is needed.
 
 The server advertises one tool:
 
-| Name | Input | Result |
-| --- | --- | --- |
+| Name                         | Input                                                                          | Result                                                                                                         |
+| ---------------------------- | ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 | `inspect_sysml_declarations` | `relative_path`: string path to a `.sysml` file relative to this lab directory | JSON object containing the lab-relative file path, declaration count, and ordered `{line, kind, name}` entries |
 
 The tool reads only files whose resolved paths remain inside `AIWeek4_Lab` and
@@ -103,10 +103,11 @@ this Python MCP server.
 Fill this in after performing both interactive checks. Keep screenshots or
 Inspector/VS Code logs with the lab if the course requires attached evidence.
 
-| Check | Evidence to record |
-| --- | --- |
-| Inspector | Version/date, advertised schema, successful fixture result, and denied-path result |
-| VS Code | Version/date, workspace folder, tool invocation and result, and whether an approval prompt appeared |
-| Orchestration | VS Code host/MCP client started the local server |
+| Check         | Evidence to record                                                                                  |
+| ------------- | --------------------------------------------------------------------------------------------------- |
+| Inspector     | Version/date, advertised schema, successful fixture result, and denied-path result                  |
+| VS Code       | Version/date, workspace folder, tool invocation and result, and whether an approval prompt appeared |
+| Orchestration | VS Code host/MCP client started the local server                                                    |
 
-
+![alt text](image.png)
+![alt text](image-1.png)
