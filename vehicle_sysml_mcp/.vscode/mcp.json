@@ -1,0 +1,12 @@
+
+{
+  "servers": {
+    "vehicle-sysml": {
+      "type": "stdio",
+      "command": "H:\\vehicle_sysml_mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "H:\\vehicle_sysml_mcp\\server.py"
+      ]
+    }
+  }
+}
