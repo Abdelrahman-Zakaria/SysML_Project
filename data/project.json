@@ -1,0 +1,20 @@
+
+{
+  "project_id": "EV-001",
+  "project_name": "EV Charging System",
+  "description": "A synthetic electric vehicle charging system project.",
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "description": "The system shall provide reliable charging."
+    },
+    {
+      "id": "REQ-002",
+      "description": "The system shall monitor battery temperature."
+    },
+    {
+      "id": "REQ-003",
+      "description": "The system shall detect charging faults."
+    }
+  ]
+}

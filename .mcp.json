@@ -1,0 +1,15 @@
+
+{
+  "mcpServers": {
+    "sysmlProjectServer": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "${workspaceFolder}/server.py"
+      ],
+      "tools": [
+        "get_project_requirements"
+      ]
+    }
+  }
+}
