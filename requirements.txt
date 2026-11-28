@@ -1,0 +1,6 @@
+# Pinned SDK release with the Interactions API used by this adapter.
+google-genai==2.34.0
+python-dotenv>=1.0.0,<2.0.0
+httpx>=0.27.0,<1.0.0
+tenacity>=8.2.0,<10.0.0
+pytest>=8.0.0,<10.0.0
