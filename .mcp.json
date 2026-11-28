@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sysml-server": {
+      "type": "stdio",
+      "command": "D:\\ELE\\SysML_Project\\mcp-server\\.venv\\Scripts\\python.exe",
+      "args": [
+        "D:\\ELE\\SysML_Project\\mcp-server\\server.py"
+      ]
+    }
+  }
+}

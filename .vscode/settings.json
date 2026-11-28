@@ -1,3 +1,9 @@
 {
-    "markdown.validate.enabled": true
+    "chat.mcp.discovery.enabled": {
+      "claude-desktop": false,
+      "windsurf": false,
+      "cursor-global": false,
+      "cursor-workspace": false
+    },
+"mcp.configPath": "D:\\ELE\\SysML_Project\\mcp-server\\.mcp.json"
 }
