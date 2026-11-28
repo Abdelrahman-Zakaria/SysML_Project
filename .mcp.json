@@ -1,15 +1,15 @@
 
+
 {
   "mcpServers": {
     "sysmlProjectServer": {
       "type": "stdio",
-      "command": "python",
+      "command": "C:\\Users\\COMPU MARTS\\Desktop\\Grad Project\\Sysml project\\Week 4\\MCP-Lab\\.venv\\Scripts\\python.exe",
       "args": [
-        "${workspaceFolder}/server.py"
+        "C:\\Users\\COMPU MARTS\\Desktop\\Grad Project\\Sysml project\\Week 4\\MCP-Lab\\server.py"
       ],
-      "tools": [
-        "get_project_requirements"
-      ]
+      "cwd": "C:\\Users\\COMPU MARTS\\Desktop\\Grad Project\\Sysml project\\Week 4\\MCP-Lab"
     }
   }
 }
+
