@@ -84,10 +84,19 @@ the Inspector.
 
 ## Configure and invoke from VS Code
 
-Open the `AIWeek4_Lab` folder itself as the VS Code workspace. Its
-`.vscode/mcp.json` starts the local `.venv` Python executable and `Server.py`
-over `stdio`. If the Python environment does not exist yet, complete the
-installation steps above first.
+**Note:** Open the `AIWeek4_Lab` project folder itself as the main VS Code
+workspace. This makes the inline codelens appear above
+`"sysml-model-inspector"` in `.vscode/mcp.json`, where you can start the MCP
+server.
+
+1. If the Python environment does not exist yet, complete the installation
+   steps above first. The `.vscode/mcp.json` configuration starts the local
+   `.venv` Python executable and `Server.py` over `stdio`.
+2. In Copilot Chat, submit this prompt:
+
+   ```text
+   Call the inspect_sysml_declarations tool from the sysml-model-inspector MCP server on fixtures/elevator_stub.sysml and list each declaration with its line number.
+   ```
 
 Trust the local server when VS Code prompts you, inspect the offered tool, and
 invoke it with the synthetic path `fixtures/elevator_stub.sysml`. Confirm the
