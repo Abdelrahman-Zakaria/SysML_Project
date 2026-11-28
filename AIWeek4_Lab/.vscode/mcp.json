@@ -1,9 +1,9 @@
 {
   "inputs": [
     {
-      "id": "optional_api_token",
+      "id": "optional_provider_token",
       "type": "promptString",
-      "description": "Optional runtime secret (never hardcoded or committed)",
+      "description": "Optional runtime token (never stored in Git)",
       "password": true
     }
   ],
