@@ -1,0 +1,15 @@
+
+{
+  "mcpServers": {
+    "sysml-requirements": {
+      "type": "stdio",
+      "command": "F:\\Fall2026\\GP1\\sysml-mcp-explorer\\.venv\\Scripts\\python.exe",
+      "args": [
+        "F:\\Fall2026\\GP1\\sysml-mcp-explorer\\server.py"
+      ],
+      "tools": [
+        "get_model_requirements"
+      ]
+    }
+  }
+}
