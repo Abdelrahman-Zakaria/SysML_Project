@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "sysml-v2-server": {
+      "type": "stdio",
+      "command": "F:\\Fall 26\\Graduation Project\\Plans\\Week 4\\LAB 4\\.venv\\Scripts\\python.exe",
+      "args": [
+        "server.py"
+      ],
+      "cwd": "F:\\Fall 26\\Graduation Project\\Plans\\Week 4\\LAB 4"
+    }
+  }
+}
