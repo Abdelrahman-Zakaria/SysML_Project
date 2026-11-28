@@ -1,17 +1,9 @@
 {
-  "inputs": [
-    {
-      "id": "optional_provider_token",
-      "type": "promptString",
-      "description": "Optional runtime token (never stored in Git)",
-      "password": true
-    }
-  ],
   "servers": {
     "sysml-model-inspector": {
       "type": "stdio",
       "command": "${workspaceFolder}/.venv/Scripts/python.exe",
-      "args": ["${workspaceFolder}/server.py"],
+      "args": ["${workspaceFolder}/Server.py"],
       "env": {
         "PYTHONUNBUFFERED": "1"
       }
