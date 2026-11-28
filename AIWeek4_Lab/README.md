@@ -109,3 +109,4 @@ Inspector/VS Code logs with the lab if the course requires attached evidence.
 | VS Code | Version/date, workspace folder, tool invocation and result, and whether an approval prompt appeared |
 | Orchestration | VS Code host/MCP client started the local server |
 
+
