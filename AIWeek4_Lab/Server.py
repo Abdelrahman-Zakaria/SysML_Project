@@ -2,14 +2,14 @@ import re
 from pathlib import Path
 from typing import Annotated
 from pydantic import Field
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
 WORKSPACE_ROOT = Path(__file__).resolve().parent
 DECLARATION_PATTERN = re.compile(
     r"^\s*(package|part\s+def|port\s+def|action\s+def|requirement\s+def)\s+([A-Za-z_][A-Za-z0-9_]*)"
 )
 
-mcp = FastMCP("sysml-model-inspector")
+mcp = MCPServer("sysml-model-inspector")
 
 
 @mcp.tool()
